@@ -2,4 +2,4 @@ The !info command uses an argument to give the user information about the bot. C
 
 Syntax:
 
-!info <version or author>
+!info &lt;version or author&gt;
