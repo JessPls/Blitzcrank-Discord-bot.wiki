@@ -1,6 +1,6 @@
 <ul>
 <li>[[Home]]</li>
-<li>[[Commands]]
+<li>Commands
    <ul>
       <li>[[!ping]]</li>
       <li>[[!info]]</li>
