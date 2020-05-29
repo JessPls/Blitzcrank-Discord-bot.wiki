@@ -2,5 +2,6 @@ The !dice command has two uses. The first is the regular !dice command with no o
 
 Syntax:
 
-!dice
+!dice<br/>
+OR<br/>
 !dice &lt;numberOfSides&gt;
