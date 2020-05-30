@@ -2,10 +2,10 @@ The !dice command has two uses. The first is the regular !dice command with no o
 
 Syntax:
 
-Syntax:
-
 "!dice" - Rolls a 6-sided dice and give output
+
 Example: !dice
+
 Output: "You rolled a 4!"
 
 "!dice [sides]" - Rolls a dice with <sides> number of sides
