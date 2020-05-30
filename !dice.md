@@ -2,20 +2,26 @@ The !dice command has two uses. The first is the regular !dice command with no o
 
 Syntax:
 
-"!dice" - Rolls a 6-sided dice and give output
+### "!dice" - Rolls a 6-sided dice and give output
 
 Example: !dice
 
 Output: "You rolled a 4!"
 
-"!dice [sides]" - Rolls a dice with <sides> number of sides
+### "!dice [sides]" - Rolls a dice with <sides> number of sides
+
 Example: !dice 20
+
 Output: "You rolled a 13!"
 
-"!dice [sides] [number of die]" - Rolls a dice with <sides> number of sides <number of die> times
+### "!dice [sides] [number of die]" - Rolls a dice with <sides> number of sides <number of die> times
+
 Example: !dice 20 3
+
 Output: "You rolled 3 dice for a total of 29!"
 
-"!dice #d#" - Rolls a number of dice with a number of sides, formatted in dice notation
+### "!dice #d#" - Rolls a number of dice with a number of sides, formatted in dice notation
+
 Example: !dice 4d12
+
 Output: "You rolled 4 dice for a total of 27!"
