@@ -3,7 +3,7 @@
 * Added the *!info purpose* and *!info wiki* commands
 * Fixed security concern with the bot token
 * Changed the *!dice* command to accept a parameter for the number of sides on the dice
-* Added the !changelog command
+* Added the *!changelog* command
 
 ### Version 1.0.0
 * Initial project version
