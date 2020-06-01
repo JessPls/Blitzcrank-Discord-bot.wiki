@@ -16,4 +16,5 @@
    </ul>
 </li>
 <li>[[About the Development Team]]</li>
+<li>[[Changelogs]]</li>
 </ul>
