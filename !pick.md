@@ -4,6 +4,6 @@ The !pick command will make the bot pick between multiple options. Similar to th
 
 !pick &lt;option1&gt; or &lt;option2&gt; or &lt;option3&gt; or ...
 
-### Output:
+### Example Output:
 
 I pick option3!
