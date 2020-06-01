@@ -15,4 +15,5 @@
       <li>[[!commands]]</li>
    </ul>
 </li>
+<li>[[About the Development Team]]</li>
 </ul>
