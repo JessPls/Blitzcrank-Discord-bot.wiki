@@ -6,5 +6,5 @@ The !poll command will create a simple yes or no poll based off of the user's qu
 
 ### Output:
 
-question
+question<br/>
 (react: 👍 👎)
