@@ -1,10 +1,20 @@
-### Version 1.0.1
+## Version 1.1.0 ##
+* Changed the !dice command to allow multiple dice to be rolled at once
+* Changed the !pick command to be able to pick between more than 2 options
+* Added help options for all commands that can be accessed with !&gt;command&lt; help
+* Added fallback for invalid commands
+* Updated the !commands command to be more descriptive
+* Added a random meme generator
+* Added an easter egg (Shhh it's a secret!)
+* Bug fixes
+
+## Version 1.0.1 ##
 * Changed the organization of the bot to use a Command Handler instead of a super long index.js file
 * Added the *!info purpose* and *!info wiki* commands
 * Fixed security concern with the bot token
 * Changed the *!dice* command to accept a parameter for the number of sides on the dice
 * Added the *!changelog* command
 
-### Version 1.0.0
+## Version 1.0.0 ##
 * Initial project version
 * Implemented *!8ball*, *!chance*, *!choice*, *!commands*, *!dice*, *!info &lt;version or author&gt;*, *!insult*, *!pick*, *!ping*, and *!poll* commands
