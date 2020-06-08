@@ -11,6 +11,7 @@
       <li>[[!choice]]</li>
       <li>[[!pick]]</li>
       <li>[[!poll]]</li>
+      <li>[[!meme]]</li>
       <li>[[!changelog]]</li>
       <li>[[!commands]]</li>
    </ul>
