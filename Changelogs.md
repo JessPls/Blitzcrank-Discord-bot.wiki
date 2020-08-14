@@ -1,3 +1,8 @@
+## Version 1.1.1 ##
+* Updated bot for hosting on the cloud so Blitzcrank is available more often!
+* Improved bot info security
+* Updated README installation file to accurately reflect changes
+
 ## Version 1.1.0 ##
 * Changed the !dice command to allow multiple dice to be rolled at once
 * Changed the !pick command to be able to pick between more than 2 options
