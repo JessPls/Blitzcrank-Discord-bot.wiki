@@ -1,3 +1,9 @@
+## Changelog Version 1.2.0 ##
+* Added the !sus command, based off of Among Us. Blitzcrank will tell you whether something is sus or not, with reasoning
+* Added the !ttt command, which allows users to play Tic-tac-toe against each other in Discord! Sub-commands include !ttt join, !ttt leave, !ttt <num>
+* Began implementing an organization structure that would allow for other Discord games to be possible in the future
+* Bug fixes
+
 ## Version 1.1.1 ##
 * Updated bot for hosting on the cloud so Blitzcrank is available more often!
 * Improved bot info security
