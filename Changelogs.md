@@ -1,3 +1,8 @@
+## Changelog Version 1.3.0 ##
+* Added .hangman command to play Hangman against Blitzcrank, future implementation with players possible
+* Changed command prefix from ! to . to help with overlapping commands with other bots
+* Patched security vulnerabilities with outdated libraries
+
 ## Changelog Version 1.2.0 ##
 * Added the !sus command, based off of Among Us. Blitzcrank will tell you whether something is sus or not, with reasoning
 * Added the !ttt command, which allows users to play Tic-tac-toe against each other in Discord! Sub-commands include !ttt join, !ttt leave, !ttt <num>
