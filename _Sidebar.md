@@ -2,7 +2,7 @@
 <li>[[Home]]</li>
 <li>Commands
    <ul>
-      <li>[[!ping]]</li>
+      <li>[[.ping]]</li>
       <li>[[!info]]</li>
       <li>[[!dice]]</li>
       <li>[[!chance]]</li>
