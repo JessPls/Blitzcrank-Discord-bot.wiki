@@ -3,17 +3,17 @@
 <li>Commands
    <ul>
       <li>[[.ping]]</li>
-      <li>[[!info]]</li>
-      <li>[[!dice]]</li>
-      <li>[[!chance]]</li>
-      <li>[[!8ball]]</li>
-      <li>[[!insult]]</li>
-      <li>[[!choice]]</li>
-      <li>[[!pick]]</li>
-      <li>[[!poll]]</li>
-      <li>[[!meme]]</li>
-      <li>[[!changelog]]</li>
-      <li>[[!commands]]</li>
+      <li>[[.info]]</li>
+      <li>[[.dice]]</li>
+      <li>[[.chance]]</li>
+      <li>[[.8ball]]</li>
+      <li>[[.insult]]</li>
+      <li>[[.choice]]</li>
+      <li>[[.pick]]</li>
+      <li>[[.poll]]</li>
+      <li>[[.meme]]</li>
+      <li>[[.changelog]]</li>
+      <li>[[.commands]]</li>
    </ul>
 </li>
 <li>[[About the Development Team]]</li>
