@@ -12,6 +12,8 @@
       <li>[[.pick]]</li>
       <li>[[.poll]]</li>
       <li>[[.meme]]</li>
+      <li>[[.ttt]]</li>
+      <li>[[.hangman]]</li>
       <li>[[.changelog]]</li>
       <li>[[.commands]]</li>
    </ul>
